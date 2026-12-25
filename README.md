@@ -50,6 +50,17 @@
 
 ---
 
+## 📌 پروژه‌های پین‌شده
+
+- [**Nova-Proxy**](https://github.com/ajavid88/Nova-Proxy) — پنل گرافیکی همه‌کاره پروکسی روی Cloudflare Worker با پشتیبانی VLESS، Trojan، Shadowsocks و داشبورد دوزبانه
+- [**Xray-Fragment-Finder**](https://github.com/ajavid88/Xray-Fragment-Finder) — ابزار پایتونی برای یافتن بهترین تنظیمات `fragment` در Xray به‌صورت خودکار
+- [**KenarGozar**](https://github.com/ajavid88/KenarGozar) — اسکنر IP تمیز کلادفلر و عیب‌یابی شبکه محلی برای V2ray
+- [**SSTVAE**](https://github.com/ajavid88/SSTVAE) — ارسال تصویر روی رادیو HF با استفاده از کدک عصبی (Autoencoder) به‌جای روش‌های سنتی
+- [**PSG**](https://github.com/ajavid88/PSG) — سامانه هوشمند تولید اشتراک پروکسی برای Clash، Sing-box و کلاینت‌های محبوب
+- [**Mize-Kare_CF**](https://github.com/ajavid88/Mize-Kare_CF) — میزکار مدیریت ورکر CFnew برای عبور از محدودیت اینترنت
+
+---
+
 ## 🚀 پروژه‌های منتخب
 
 | پروژه | توضیح | تکنولوژی |
@@ -67,26 +78,20 @@
 
 <div align="center">
 
-<!-- کارت‌های آماری با تغییر خودکار بین تم روشن و تیره -->
-<a href="https://github-stats-extended.vercel.app/api?username=ajavid88">
-  <picture>
-    <source srcset="https://github-stats-extended.vercel.app/api?username=ajavid88&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" media="(prefers-color-scheme: dark)" />
-    <img height="180" align="center" src="https://github-stats-extended.vercel.app/api?username=ajavid88&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  </picture>
-</a>
+<picture>
+  <source srcset="https://github-stats-extended.vercel.app/api?username=ajavid88&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" media="(prefers-color-scheme: dark)" />
+  <img height="180" align="center" src="https://github-stats-extended.vercel.app/api?username=ajavid88&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+</picture>
 
-<a href="https://github-stats-extended.vercel.app/api/top-langs?username=ajavid88">
-  <picture>
-    <source srcset="https://github-stats-extended.vercel.app/api/top-langs?username=ajavid88&layout=compact&theme=radical&hide_border=true&langs_count=8" media="(prefers-color-scheme: dark)" />
-    <img height="180" align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=ajavid88&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Top Languages" />
-  </picture>
-</a>
+<picture>
+  <source srcset="https://github-stats-extended.vercel.app/api/top-langs?username=ajavid88&layout=compact&theme=radical&hide_border=true&langs_count=8" media="(prefers-color-scheme: dark)" />
+  <img height="180" align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=ajavid88&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Top Languages" />
+</picture>
 
 </div>
 
 <div align="center">
 
-<!-- کارت Streak (با پشتیبانی از تم روشن/تیره) -->
 <picture>
   <source srcset="https://github-readme-streak-stats.herokuapp.com/?user=ajavid88&theme=radical&hide_border=true" media="(prefers-color-scheme: dark)" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ajavid88&theme=default&hide_border=true" alt="GitHub Streak" />
@@ -126,10 +131,9 @@
 
 <div align="center">
 
-<!-- این بخش پس از اجرای Action و ساخته شدن برنچ output نمایش داده می‌شود -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ajavid88/ajavid88/output/snake-dark.svg">
-  <img alt="Cobrinha comendo minhas contribuições" src="https://raw.githubusercontent.com/ajavid88/ajavid88/output/snake.svg">
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/ajavid88/ajavid88/output/snake.svg">
 </picture>
 
 </div>
