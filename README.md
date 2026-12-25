@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 سلام، من Javid هستم
+# 👋 سلام، من احمد جاوید هستم
 
 ### ⚡ توسعه‌دهنده ابزارهای شبکه، پروکسی و دور زدن فیلترینگ
 
@@ -63,18 +63,74 @@
 
 ---
 
-## 📊 آمار گیت‌هاب
+## 📊 آمار گیت‌هاب (با پشتیبانی از تم روشن/تیره)
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ajavid88&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" width="49%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ajavid88&theme=radical&hide_border=true" alt="GitHub Streak" width="49%" />
+<!-- کارت‌های آماری با تغییر خودکار بین تم روشن و تیره -->
+<a href="https://github-stats-extended.vercel.app/api?username=ajavid88">
+  <picture>
+    <source srcset="https://github-stats-extended.vercel.app/api?username=ajavid88&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" media="(prefers-color-scheme: dark)" />
+    <img height="180" align="center" src="https://github-stats-extended.vercel.app/api?username=ajavid88&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  </picture>
+</a>
+
+<a href="https://github-stats-extended.vercel.app/api/top-langs?username=ajavid88">
+  <picture>
+    <source srcset="https://github-stats-extended.vercel.app/api/top-langs?username=ajavid88&layout=compact&theme=radical&hide_border=true&langs_count=8" media="(prefers-color-scheme: dark)" />
+    <img height="180" align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=ajavid88&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Top Languages" />
+  </picture>
+</a>
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajavid88&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" width="55%" />
+<!-- کارت Streak (با پشتیبانی از تم روشن/تیره) -->
+<picture>
+  <source srcset="https://github-readme-streak-stats.herokuapp.com/?user=ajavid88&theme=radical&hide_border=true" media="(prefers-color-scheme: dark)" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ajavid88&theme=default&hide_border=true" alt="GitHub Streak" />
+</picture>
+
+</div>
+
+---
+
+## 🏆 جام‌های افتخار گیت‌هاب
+
+<div align="center">
+
+<picture>
+  <source srcset="https://github-profile-trophy.vercel.app/?username=ajavid88&theme=onedark&no-frame=true&row=1&column=7" media="(prefers-color-scheme: dark)" />
+  <img src="https://github-profile-trophy.vercel.app/?username=ajavid88&theme=flat&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
+</picture>
+
+</div>
+
+---
+
+## 📈 نمودار فعالیت (۳۱ روز اخیر)
+
+<div align="center">
+
+<picture>
+  <source srcset="https://github-readme-activity-graph.vercel.app/graph?username=ajavid88&theme=react-dark&hide_border=true&area=true" media="(prefers-color-scheme: dark)" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ajavid88&theme=github-compact&hide_border=true&area=true" alt="Activity Graph" />
+</picture>
+
+</div>
+
+---
+
+## 🐍 انیمیشن مار (با GitHub Actions)
+
+<div align="center">
+
+<!-- این بخش پس از اجرای Action و ساخته شدن برنچ output نمایش داده می‌شود -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ajavid88/ajavid88/output/snake-dark.svg">
+  <img alt="Cobrinha comendo minhas contribuições" src="https://raw.githubusercontent.com/ajavid88/ajavid88/output/snake.svg">
+</picture>
 
 </div>
 
